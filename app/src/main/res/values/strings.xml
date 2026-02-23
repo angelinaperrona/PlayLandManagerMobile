@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PlayLandManager Mobile</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="admin_panel_title">Panel de Administrador</string>
+    <string name="manage_games">Gestionar Juegos</string>
+    <string name="manage_confectionery">Gestionar Confitería</string>
+    <string name="manage_maintenance">Gestionar Mantenimiento</string>
+    <string name="manage_users">Gestionar Usuarios</string>
+</resources>

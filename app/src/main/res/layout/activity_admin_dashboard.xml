@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminDashboardActivity">
+
+    <TextView
+        android:id="@+id/adminTitleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/admin_panel_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="64dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/adminTitleTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/manageGamesButton"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_games"
+            android:backgroundTint="@color/primaryColor"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/manageConfectioneryButton"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_confectionery"
+            android:backgroundTint="@color/primaryColor"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/manageMaintenanceButton"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_maintenance"
+            android:backgroundTint="@color/primaryColor"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/manageUsersButton"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_users"
+            android:backgroundTint="@color/primaryColor"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
